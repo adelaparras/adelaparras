@@ -1,6 +1,6 @@
 # Alejandro De La Parra Solomon
 
-Co-Founder/CTO at **[QBRI Digital](https://qbri.digital)** / Co-Founder/CEO at **[The Solomon BRokerage Firm](https://solomonbrokerage.com)**
+Co-Founder/CTO at **[QBRI Digital](https://qbri.digital)** / Co-Founder/CEO at **[The Solomon Brokerage Firm](https://solomonbrokerage.com)**
 📍 Estonia 🇪🇪 / Mexico 🇲🇽
 
 ---
